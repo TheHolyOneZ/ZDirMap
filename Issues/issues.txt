@@ -1,7 +1,7 @@
 ISSUE #1 - MAC installer missing from Download page
 Author: BBfly1
 Opened: 2026-11-18
-Status: CLOSED (v0.1.2 added the macOS builds; follow-up window fix in v0.1.3, awaiting release publish)
+Status: CLOSED (v0.1.2 added the macOS builds; v0.1.3 builds done, website updated, awaiting release publish)
 
 Body:
   "MAC installer missing from Download page ..." (+ screenshot of the download page showing only Windows and Linux)
@@ -19,23 +19,19 @@ Analysis:
   titlebar (move, resize, traffic-light buttons) is used instead of the custom one. README has macOS install steps.
 
 Reply (draft, post after the v0.1.3 release is published):
-  Hi bb, thanks for the detailed feedback and for trying it on your Mac!
+Hi bb, thanks for the detailed feedback and for trying it on your Mac!
 
-  First, about the install: a .dmg is not an installer, it's a "disk image", basically a virtual USB stick
-  that macOS mounts and shows as a window or desktop icon. What you double-clicked was that mounted disk, and
-  the window you saw with the .app inside is simply its contents. Running the app from there means it runs
-  directly off the disk image, so nothing gets installed. That is normal for Mac apps and not something you
-  did wrong in a big way, it's just that the last step is manual:
-    1. Open the .dmg
-    2. Drag ZDirMap onto the "Applications" folder shown in that window
-    3. Eject the disk image (right-click its desktop icon -> Eject)
-    4. Start ZDirMap from Applications or Launchpad
-  Because the app isn't code-signed, the first launch needs right-click -> Open (which you already found).
+First, about the install: a .dmg is not an installer, it's a "disk image", basically a virtual USB stick that macOS mounts and shows as a window or desktop icon. What you double-clicked was that mounted disk, and the window you saw with the .app inside is simply its contents. Running the app from there means it runs directly off the disk image, so nothing gets installed. That is normal for Mac apps, the last step is just manual:
 
-  Second, the window problem was a real bug on our side, thank you for reporting it. The window had a fixed
-  size of 1480x940 and its own custom title bar, which on a MacBook screen ended up bigger than the display
-  and couldn't be moved or resized. v0.1.3 fixes this: the window now fits the screen it opens on, and on
-  macOS it uses the normal native title bar so moving and resizing work like any other Mac app.
-  Download: https://zsync.eu/zdirmap/
+1. Open the .dmg
+2. Drag ZDirMap onto the "Applications" folder shown in that window
+3. Eject the disk image (right-click its desktop icon -> Eject)
+4. Start ZDirMap from Applications or Launchpad
 
-  Please let us know if anything is still off on your Mac.
+Because the app isn't code-signed, the first launch needs right-click -> Open (which you already found).
+
+Second, the window problem was a real bug on my side, thank you for reporting it. The window had a fixed size of 1480x940 and its own custom title bar, which on a MacBook screen ended up bigger than the display and couldn't be moved or resized. v0.1.3 fixes this: the window now fits the screen it opens on, and on macOS it uses the normal native title bar so moving and resizing work like any other Mac app.
+
+Download: https://zsync.eu/zdirmap/
+
+Let me know if anything is still off on your Mac.
